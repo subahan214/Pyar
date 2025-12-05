@@ -1,0 +1,21 @@
+# Maven target folder
+target/
+
+# Maven wrapper cache
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
