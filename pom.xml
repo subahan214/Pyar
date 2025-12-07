@@ -7,7 +7,7 @@
 
     <groupId>com.THAHA</groupId>
     <artifactId>Pyar</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <packaging>war</packaging>
 
 
@@ -90,7 +90,25 @@
         </extensions>
 
         <plugins>
-
+                <plugin>
+      <groupId>org.jacoco</groupId>
+      <artifactId>jacoco-maven-plugin</artifactId>
+      <version>0.8.10</version>
+      <executions>
+        <execution>
+          <goals>
+            <goal>prepare-agent</goal>
+          </goals>
+        </execution>
+        <execution>
+          <id>report</id>
+          <phase>prepare-package</phase>
+          <goals>
+            <goal>report</goal>
+          </goals>
+        </execution>
+      </executions>
+    </plugin>
             <plugin>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>2.22.0</version>
@@ -111,8 +129,8 @@
     </build>
      <distributionManagement>
     <repository>
-        <id>MAVEN-RELEASEe</id>
-        <url>http://50.17.143.112:8081/repository/MAVEN-RELEASEe</url>
+        <id>maven-release1</id>
+        <url>http://44.223.13.58:8081/repository/maven-release1/</url>
     </repository>
 </distributionManagement>
 
@@ -122,6 +140,7 @@
     <profiles>
 
         <profile>
+
             <id>jar</id>
             <activation>
                 <activeByDefault>true</activeByDefault>
